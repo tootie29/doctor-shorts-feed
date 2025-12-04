@@ -1,0 +1,26 @@
+{
+    "name": "acf/doctor-shorts-feed",
+    "title": "Doctor Shorts Feed",
+    "description": "Display YouTube Shorts feed with customizable title and background color",
+    "category": "sge_blocks",
+    "icon": "video-alt3",
+    "keywords": ["youtube", "shorts", "video", "feed", "doctor"],
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "template.php"
+    },
+    "style": [ "file:./stylesheet.css" ],
+    "supports": {
+        "align": false,
+        "anchor": true
+    },
+    "example": {
+        "attributes": {
+            "mode": "edit",
+            "data": {
+                "is_preview": false
+            }
+        }
+    }
+}
+

@@ -1,0 +1,156 @@
+/**
+ * Doctor Shorts Feed Styles
+ */
+
+.dsf-shorts-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* Mobile default: 1 column */
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.dsf-short-item {
+    position: relative;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+}
+
+/* .dsf-short-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+} */
+
+.dsf-short-video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 177.78%;
+    /* 16:9 aspect ratio for YouTube videos */
+    background: #000;
+    overflow: hidden;
+    border-radius: 8px 8px 0 0;
+}
+
+.dsf-short-embed {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.dsf-short-title {
+    margin: 12px 15px 8px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #333;
+}
+
+.dsf-short-date {
+    display: block;
+    margin: 0 15px 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+.dsf-no-shorts {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+}
+
+/* Slick slider overrides for mobile */
+.dsf-shorts-container.slick-initialized {
+    display: block;
+    padding: 15px 0 25px;
+}
+
+.dsf-shorts-container.slick-initialized .dsf-short-item {
+    margin: 0 10px;
+}
+
+.dsf-shorts-container .slick-dots {
+    bottom: -10px;
+}
+
+/* Tablet styles (768px - 1023px): 2 columns */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .dsf-shorts-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .dsf-short-title {
+        font-size: 16px;
+        margin: 15px 20px 10px;
+    }
+
+    .dsf-short-date {
+        font-size: 14px;
+        margin: 0 20px 20px;
+    }
+
+}
+
+/* Small desktop / large tablet (1024px - 1279px): 3 columns */
+@media (min-width: 1024px) and (max-width: 1279px) {
+    .dsf-shorts-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        padding: 24px 0;
+    }
+}
+
+/* Large desktop (1280px onwards): 4 columns */
+@media (min-width: 1280px) {
+    .dsf-shorts-container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        padding: 30px 0;
+    }
+
+    .dsf-short-item {
+        border-radius: 12px;
+    }
+
+    .dsf-short-title {
+        font-size: 16px;
+        margin: 15px 20px 10px;
+    }
+
+    .dsf-short-date {
+        font-size: 14px;
+        margin: 0 20px 20px;
+    }
+}
+
+/* Mobile styles (0px - 767px) - 1 column + Slick slider */
+@media (max-width: 767px) {
+    .dsf-shorts-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .dsf-short-item {
+        border-radius: 8px;
+    }
+
+    .dsf-short-title {
+        font-size: 14px;
+        margin: 12px 15px 8px;
+    }
+
+    .dsf-short-date {
+        font-size: 12px;
+        margin: 0 15px 15px;
+    }
+
+}
